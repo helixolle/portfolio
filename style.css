@@ -591,6 +591,20 @@ nav {
   opacity: 0.6;
 }
 
+.intro-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 20px;
+}
+
+.intro-links a {
+  padding: 10px 0;
+  font: 14px 'RetorikaMono', monospace;
+  color: var(--text);
+  text-underline-offset: 4px;
+  pointer-events: auto;
+}
+
 .psb-arrow {
   font-family: 'RetorikaMono', monospace;
   font-size: 15px;
