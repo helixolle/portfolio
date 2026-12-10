@@ -37,7 +37,7 @@ setInterval(updateClock, 1000);
 const hamburger = document.getElementById('hamburger');
 const mobileNav = document.getElementById('mobileNav');
 
-hamburger.addEventListener('click', () => {
+hamburger?.addEventListener('click', () => {
   const isOpen = mobileNav.classList.toggle('open');
   hamburger.classList.toggle('open', isOpen);
   document.body.style.overflow = isOpen ? 'hidden' : '';

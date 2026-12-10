@@ -592,6 +592,15 @@ main {
 }
 
 /* Video block */
+.video-block iframe {
+  display: block;
+  width: 100%;
+  max-width: 640px;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  border: 0;
+}
+
 .video-block video {
   background: #000;
 }
