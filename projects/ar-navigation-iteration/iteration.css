@@ -1,25 +1,28 @@
-.plates {
-  grid-column: 1 / -1;
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: clamp(16px, 4vw, 48px);
-  margin-top: 32px;
-  padding: clamp(16px, 4vw, 48px);
-  background: #e6ece8;
-}
-.plates figure { margin: 0; min-width: 0; }
-.plates img { display: block; width: 100%; height: auto; }
-.plates figcaption { font: 13px/1.5 'RetorikaMono', monospace; }
-.notebooks { background: #f0ede6; }
-.notebooks figcaption { margin-top: 10px; }
-.comparison { grid-template-columns: repeat(2, minmax(0, 275px)); justify-content: center; }
-.comparison figcaption { margin-bottom: 12px; }
 .section-body h2 {
   font: 600 clamp(24px, 3vw, 36px)/1.15 'Clash Display', sans-serif;
   margin-bottom: 16px;
 }
-.video-block { margin-bottom: 24px; }
-@media (max-width: 600px) {
-  .plates { grid-template-columns: minmax(0, 1fr); gap: 24px; }
-  .comparison { grid-template-columns: minmax(0, 275px); }
+.screen-gallery {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(16px, 3vw, 42px);
+  margin-top: 32px;
+  padding: clamp(18px, 3vw, 42px);
+  background: #e4ede8;
+}
+.screen-gallery figure { margin: 0; min-width: 0; }
+.screen-gallery img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 3px solid #20302d;
+  border-radius: 20px;
+  background: #fafbf7;
+  box-shadow: 0 6px 16px #214c3620;
+}
+.screen-gallery figcaption { margin-top: 16px; font-size: 15px; line-height: 1.45; }
+.screen-gallery b { display: block; }
+@media (max-width: 800px) {
+  .screen-gallery { grid-template-columns: minmax(0, 360px); justify-content: center; gap: 32px; }
 }

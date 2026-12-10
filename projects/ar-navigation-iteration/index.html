@@ -4,7 +4,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>AR-Navigation / Iteration 02 — Olle Lomberg Davegård</title>
+  <title>Library Lens — Olle Lomberg Davegård</title>
   <link rel="stylesheet"
     href="https://api.fontshare.com/v2/css?f[]=chillax@700,600&f[]=clash-display@400,500,600&display=swap" />
   <link rel="stylesheet" href="../../shared/project.css" />
@@ -39,70 +39,56 @@
     <div class="main-inner">
       <div class="main-left"></div>
       <div class="main-right">
-        <h1 class="project-title">AR-Navigation / Iteration 02</h1>
-        <div class="project-tagline">Finding the music shelves, one decision at a time.</div>
+        <h1 class="project-title">Library Lens</h1>
+        <div class="project-tagline">Camera-based wayfinding for Gothenburg City Library.</div>
       </div>
       <div class="full-width">
         <div class="info-bar">
           <div class="info-item"><div class="info-label">Focus</div><div class="info-value">Interaction design</div></div>
           <div class="info-item"><div class="info-label">Setting</div><div class="info-value">Gothenburg City Library</div></div>
-          <div class="info-item"><div class="info-label">Format</div><div class="info-value">Process retrospective</div></div>
+          <div class="info-item"><div class="info-label">Format</div><div class="info-value">AR navigation prototype</div></div>
           <div class="info-item"><div class="info-label">Project year</div><div class="info-value">2024</div></div>
         </div>
-        <div class="hero-img hero-img--natural"><img src="../ar-navigation/img/hero.png" alt="The original prototype: a destination list, the AR arrow on the library floor, and the arrival marker"></div>
         <section class="content-section">
-          <div class="section-label">The assignment</div>
+          <div class="section-label">The brief</div>
           <div class="section-body">
-            <h2>Find the music shelves without reading a floor plan</h2>
-            <p>At Gothenburg City Library, the task was to find <em>Musikböcker och filmer</em> using a phone. Two interviews informed the design: one about navigating libraries with ADHD, the other about finding a way through public spaces with dyslexia.</p>
-            <p>This edition follows the original work from the notebook to the library floor. The sketches, wireframes, and prototype captures below are from the 2024 academic project.</p>
+            <h2>Which way to the music shelves?</h2>
+            <p>At Gothenburg City Library, a visitor looking for <em>Musikböcker och filmer</em> has to translate a section name into a place and then work out which aisle leads there. This project explores a shorter interaction: pick the section and see the next direction through the phone camera.</p>
           </div>
         </section>
         <section class="content-section">
-          <div class="section-label">01 / Notebook</div>
-          <div class="section-body"><h2>Before the arrow had a shape</h2>
-            <p>The first drawings explore the sequence across several small phone screens. The next pair zooms in on the camera view: how much of the interface is needed when the library itself is already on screen?</p>
-          </div>
-          <div class="plates notebooks">
-            <figure><img src="img/notebook-flow.webp" loading="lazy" alt="Original notebook page showing two rows of hand-drawn phone screens"><figcaption>01a · Mapping the screen sequence</figcaption></figure>
-            <figure><img src="img/notebook-camera.webp" loading="lazy" alt="Two hand-drawn camera-view layouts with handwritten design notes between them"><figcaption>01b · Exploring the camera view</figcaption></figure>
+          <div class="section-label">Research</div>
+          <div class="section-body">
+            <h2>Design for the point where someone hesitates</h2>
+            <p>Two interviews shaped the brief: one with a visitor with ADHD about navigating libraries, and one with a person with dyslexia about finding their way through public spaces. Interpreting signs, remembering several directions, and deciding whether to ask for help each added work to a simple visit.</p>
+            <p>The design question became: what does someone need to know at the next junction? A single direction and the name of the destination were more useful starting points than another overview of the building.</p>
           </div>
         </section>
         <section class="content-section">
-          <div class="section-label">02 / Choose</div>
-          <div class="section-body"><h2>Choose a shelf by name</h2><p>The wireframe gives most of the screen to a list. In the prototype, those placeholder lines become the names a visitor will see in the library, including Musikböcker och filmer. Search sits above the list; the camera shortcut stays below it.</p></div>
-          <div class="plates comparison">
-            <figure><figcaption>Wireframe</figcaption><img src="img/wire-choose.webp" alt="Wireframe of a destination list with a search field and a circular action below" loading="lazy" width="402" height="874"></figure>
-            <figure><figcaption>Original prototype</figcaption><img src="img/prototype-choose.webp" alt="Prototype list of Swedish library sections with search and camera controls" loading="lazy" width="402" height="874"></figure>
+          <div class="section-label">Interaction design</div>
+          <div class="section-body">
+            <h2>Choose, follow, arrive</h2>
+            <p>I sketched the journey as a sequence of small phone screens, then used wireframes to place the destination list, camera cue, and arrival message. The list uses the library’s own section names so the visitor can recognize the label again at the shelf. Scanning a QR code offers another way to start.</p>
+            <p>During guidance, the camera needs the middle of the screen. The destination stays above the view; the instruction and exit action sit below it. At arrival, a check mark and “Du är framme!” replace the arrow. The visitor can still see the shelf while reading the confirmation.</p>
           </div>
         </section>
         <section class="content-section">
-          <div class="section-label">03 / Follow</div>
-          <div class="section-body"><h2>Put the direction on the floor</h2><p>The wireframe sets aside the centre of the view for a directional cue. In the actual library scene, the turquoise arrow sits over the floor markings. “Följ pilarnas riktning” and the remaining distance stay near the top, clear of the route.</p></div>
-          <div class="plates comparison">
-            <figure><figcaption>Wireframe</figcaption><img src="img/wire-follow.webp" alt="Black directional arrow beneath the instruction and remaining distance in the wireframe" loading="lazy" width="402" height="874"></figure>
-            <figure><figcaption>Original prototype</figcaption><img src="img/prototype-follow.webp" alt="Turquoise AR arrow over the real library floor, with 40 meters remaining" loading="lazy" width="402" height="874"></figure>
+          <div class="section-label">Field test</div>
+          <div class="section-body">
+            <h2>Following the cue in a real library</h2>
+            <p>The prototype paired a Figma interface with a Bezi AR scene. One participant followed the guidance to the music books and films section without assistance. They also noted that the route was straightforward. A route with several similar-looking junctions would be a stronger test of the directional cue.</p>
           </div>
         </section>
         <section class="content-section">
-          <div class="section-label">04 / Arrive</div>
-          <div class="section-body"><h2>Make the end unmistakable</h2><p>The last screen keeps the camera open. The arrow gives way to FRAMME on the floor, while “Du är framme!” and zero meters confirm the same thing above it. The visitor can still see the shelves they have reached.</p></div>
-          <div class="plates comparison">
-            <figure><figcaption>Wireframe</figcaption><img src="img/wire-arrive.webp" alt="Arrival wireframe with FRAMME in perspective on the floor" loading="lazy" width="402" height="874"></figure>
-            <figure><figcaption>Original prototype</figcaption><img src="img/prototype-arrive.webp" alt="Original camera view beside the library shelves, with the turquoise FRAMME arrival marker" loading="lazy" width="402" height="874"></figure>
+          <div class="section-label">Prototype mockups</div>
+          <div class="section-body">
+            <h2>From the section list to the shelf</h2>
+            <p>Three screen designs show the route in Swedish. Text sits on solid panels so it stays legible against busy shelves. Shape and wording carry the instruction together: the visitor doesn’t need to distinguish colours to know when to stop.</p>
           </div>
-        </section>
-        <section class="content-section">
-          <div class="section-label">05 / In the library</div>
-          <div class="section-body"><h2>Watch the original route</h2>
-            <p>The prototype paired a Figma interface with a Bezi AR scene. In the original test, one participant followed the guidance to Musikböcker och filmer without assistance. The recording shows how the cue sits in the physical space.</p>
-            <div class="video-block" style="margin-top: 24px;">
-              <iframe title="Original AR navigation prototype at Gothenburg City Library" src="https://player.vimeo.com/video/1067061936?h=2b486daf3b" width="640"
-                height="360" frameborder="0" referrerpolicy="strict-origin-when-cross-origin"
-                allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share"
-                allowfullscreen></iframe>
-            </div>
-            <p><a href="../ar-navigation/index.html">Read the original research and test notes →</a></p>
+          <div class="screen-gallery">
+            <figure><img src="img/destination.svg" width="360" height="720" loading="lazy" alt="Swedish destination picker with search, named library sections, and a Scan QR code button"><figcaption><b>01 · Choose</b> Find a section by name or scan a code.</figcaption></figure>
+            <figure><img src="img/guidance.svg" width="360" height="720" loading="lazy" alt="Camera placeholder showing an outlined directional arrow, the destination name, 40 metres remaining, and an end-guidance button"><figcaption><b>02 · Follow</b> Follow one directional cue at a time.</figcaption></figure>
+            <figure><img src="img/arrival.svg" width="360" height="720" loading="lazy" alt="Camera placeholder with a check mark, zero metres remaining, the named destination and a Done button"><figcaption><b>03 · Arrive</b> Confirm the shelf and finish the route.</figcaption></figure>
           </div>
         </section>
         <a href="../../index.html" class="next-project">
