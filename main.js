@@ -32,9 +32,11 @@ const staggerDelay = [0, 0.1, 0.2];
 
 // ── CONTENT PIN ───
 // ── CONSTANTS ───
-const BLUR_END      = 150;
-const COLLAPSE_LEAD = 650; // how long wordmark collapses before content scrolls
-const PHASE_START   = BLUR_END;
+const PHASE_START = 150;
+const intro = document.querySelector('.psb-bottom');
+const main = document.getElementById('colMain');
+const pageGrid = document.getElementById('pageGrid');
+function introDistance() { return window.innerWidth <= 700 ? 120 : PHASE_START; }
 
 function PHASE_END() {
   return document.getElementById('about').offsetTop * 0.18 + 200;
@@ -42,24 +44,10 @@ function PHASE_END() {
 
 
 function updateContentPin() {
-  if (window.innerWidth <= 700) return;
-  const main = document.getElementById('colMain');
-  const pinReleaseStart = BLUR_END + COLLAPSE_LEAD;
-  const pinReleaseEnd   = pinReleaseStart + 150;
-
-  if (window.scrollY <= BLUR_END) {
-    // blur phase — counteract scroll fully
-    main.style.transform = `translateY(${window.scrollY}px)`;
-  } else if (window.scrollY <= pinReleaseStart) {
-    // collapse phase — hold at BLUR_END offset, wordmark collapses
-    main.style.transform = `translateY(${BLUR_END}px)`;
-  } else if (window.scrollY <= pinReleaseEnd) {
-    // ease release
-    const t = easeInOut((window.scrollY - pinReleaseStart) / 150);
-    main.style.transform = `translateY(${BLUR_END * (1 - t)}px)`;
-  } else {
-    main.style.transform = '';
-  }
+  const distance = introDistance();
+  pageGrid.style.paddingTop = `${distance}px`;
+  const remaining = Math.max(0, distance - window.scrollY);
+  main.style.transform = remaining ? `translateY(${-remaining}px)` : '';
 }
 
 
@@ -130,7 +118,8 @@ function scrollToSection(id) {
   const target = document.getElementById(id);
   if (!target) return;
   const offset = window.innerWidth <= 700 ? 56 : 24;
-  const top    = target.getBoundingClientRect().top + window.scrollY - offset;
+  const remaining = Math.max(0, introDistance() - window.scrollY);
+  const top = target.getBoundingClientRect().top + window.scrollY + remaining - offset;
   window.scrollTo({ top, behavior: 'smooth' });
 }
 
@@ -448,16 +437,13 @@ setInterval(updateClock, 1000);
 // ── BLUR CROSSFADE ───
 
 function updateBlurReveal() {
-  const psbBottom   = document.querySelector('.psb-bottom');
   const projectGrid = document.querySelector('#projects .project-grid');
-  const blurEnd     = window.innerWidth <= 700 ? 30 : BLUR_END;
-  const p = Math.max(0, Math.min(1, window.scrollY / blurEnd));
+  const p = Math.max(0, Math.min(1, window.scrollY / introDistance()));
   const e = easeInOut(p);
 
-  if (psbBottom) {
-    psbBottom.style.filter  = `blur(${e * 10}px)`;
-    psbBottom.style.opacity = String(1 - e);
-  }
+  intro.style.filter = `blur(${e * 10}px)`;
+  intro.style.opacity = String(1 - e);
+  intro.style.visibility = p === 1 ? 'hidden' : 'visible';
 
   if (projectGrid) {
     projectGrid.style.filter  = `blur(${(1 - e) * 10}px)`;
@@ -488,6 +474,8 @@ animateLeft();
 
 
 // ── INIT ───
+updateContentPin();
+updateBlurReveal();
 document.fonts.ready.then(() => {
   cacheWidths();
   updateHeader();
