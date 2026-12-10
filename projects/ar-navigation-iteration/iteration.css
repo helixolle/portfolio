@@ -23,7 +23,6 @@
 }
 .screen-gallery figcaption { margin-top: 16px; font-size: 15px; line-height: 1.45; }
 .screen-gallery b { display: block; }
-.photo-credit { grid-column: 1 / -1; margin-top: 12px; }
 @media (max-width: 800px) {
   .screen-gallery { grid-template-columns: minmax(0, 360px); justify-content: center; gap: 32px; }
 }
