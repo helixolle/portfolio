@@ -1,30 +1,25 @@
-.boards {
+.plates {
   grid-column: 1 / -1;
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 20px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(16px, 4vw, 48px);
   margin-top: 32px;
+  padding: clamp(16px, 4vw, 48px);
+  background: #e6ece8;
 }
-
-.boards figure { margin: 0; }
-.boards img { display: block; width: 100%; height: auto; }
-.boards figcaption {
-  padding-top: 10px;
-  font: 12px/1.5 'RetorikaMono', monospace;
-}
-.screens img {
-  border: 1px solid var(--border);
-  border-radius: 12px;
-}
+.plates figure { margin: 0; min-width: 0; }
+.plates img { display: block; width: 100%; height: auto; }
+.plates figcaption { font: 13px/1.5 'RetorikaMono', monospace; }
+.notebooks { background: #f0ede6; }
+.notebooks figcaption { margin-top: 10px; }
+.comparison { grid-template-columns: repeat(2, minmax(0, 275px)); justify-content: center; }
+.comparison figcaption { margin-bottom: 12px; }
 .section-body h2 {
   font: 600 clamp(24px, 3vw, 36px)/1.15 'Clash Display', sans-serif;
   margin-bottom: 16px;
 }
-@media (max-width: 700px) {
-  .boards {
-    grid-template-columns: minmax(0, 360px);
-    justify-content: center;
-    gap: 28px;
-    margin-top: 0;
-  }
+.video-block { margin-bottom: 24px; }
+@media (max-width: 600px) {
+  .plates { grid-template-columns: minmax(0, 1fr); gap: 24px; }
+  .comparison { grid-template-columns: minmax(0, 275px); }
 }
