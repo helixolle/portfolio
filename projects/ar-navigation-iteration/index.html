@@ -46,56 +46,63 @@
         <div class="info-bar">
           <div class="info-item"><div class="info-label">Focus</div><div class="info-value">Interaction design</div></div>
           <div class="info-item"><div class="info-label">Setting</div><div class="info-value">Gothenburg City Library</div></div>
-          <div class="info-item"><div class="info-label">Format</div><div class="info-value">Visual design study</div></div>
-          <div class="info-item"><div class="info-label">Year</div><div class="info-value">2026</div></div>
+          <div class="info-item"><div class="info-label">Format</div><div class="info-value">Process retrospective</div></div>
+          <div class="info-item"><div class="info-label">Project year</div><div class="info-value">2024</div></div>
         </div>
-        <div class="hero-img hero-img--natural"><img src="img/cover.svg" alt="Library wayfinding: a single right-turn cue in an illustrated aisle"></div>
+        <div class="hero-img hero-img--natural"><img src="../ar-navigation/img/hero.png" alt="The original prototype: a destination list, the AR arrow on the library floor, and the arrival marker"></div>
         <section class="content-section">
-          <div class="section-label">The brief</div>
+          <div class="section-label">The assignment</div>
           <div class="section-body">
-            <h2>One route through a public library</h2>
-            <p>Imagine standing between two rows of shelves, looking for <em>Musikböcker och filmer</em>. A floor plan can tell you where the section is. The question at the end of the aisle is smaller: which way do you turn?</p>
-            <p>The <a href="../ar-navigation/index.html">original academic project</a> explored this with two interviews and a library prototype. One participant completed the route without assistance. This follow-up revisits that same journey on paper and screen. The new designs have not been tested with visitors.</p>
+            <h2>Find the music shelves without reading a floor plan</h2>
+            <p>At Gothenburg City Library, the task was to find <em>Musikböcker och filmer</em> using a phone. Two interviews informed the design: one about navigating libraries with ADHD, the other about finding a way through public spaces with dyslexia.</p>
+            <p>This edition follows the original work from the notebook to the library floor. The sketches, wireframes, and prototype captures below are from the 2024 academic project.</p>
           </div>
         </section>
         <section class="content-section">
-          <div class="section-label">01 / Sketches</div>
-          <div class="section-body"><h2>What belongs in the aisle?</h2>
-            <p>A trail of arrows gives a preview of the route, but it also asks the visitor to pick out the relevant arrow. The second sketch keeps only the turn at hand. The third asks what to show when there is no next turn.</p>
+          <div class="section-label">01 / Notebook</div>
+          <div class="section-body"><h2>Before the arrow had a shape</h2>
+            <p>The first drawings explore the sequence across several small phone screens. The next pair zooms in on the camera view: how much of the interface is needed when the library itself is already on screen?</p>
           </div>
-          <div class="boards">
-            <figure><img src="img/sketch-1.svg" alt="Pencil study of three progressively smaller arrows extending down an aisle"><figcaption>A · Trace a path</figcaption></figure>
-            <figure><img src="img/sketch-2.svg" alt="Pencil study of a single bent arrow at the junction"><figcaption>B · Mark the decision</figcaption></figure>
-            <figure><img src="img/sketch-3.svg" alt="Pencil study with a check mark where the route ends"><figcaption>C · Replace the arrow at arrival</figcaption></figure>
-          </div>
-        </section>
-        <section class="content-section">
-          <div class="section-label">02 / Wireframes</div>
-          <div class="section-body"><h2>Give each state one job</h2>
-            <p>At the entrance, choose a destination or scan a QR code. On the route, keep the middle of the camera view clear for the cue and put the instruction below it. On arrival, take the camera away: a named destination and a Done button make the end explicit.</p>
-          </div>
-          <div class="boards">
-            <figure><img src="img/wire-1.svg" loading="lazy" alt="Start wireframe with destination selection and QR scan actions"><figcaption>01 · Choose how to start</figcaption></figure>
-            <figure><img src="img/wire-2.svg" loading="lazy" alt="Guidance wireframe with camera, turn instruction and end-route control"><figcaption>02 · Follow or exit</figcaption></figure>
-            <figure><img src="img/wire-3.svg" loading="lazy" alt="Arrival wireframe with confirmation, section name and Done button"><figcaption>03 · Confirm and finish</figcaption></figure>
+          <div class="plates notebooks">
+            <figure><img src="img/notebook-flow.webp" loading="lazy" alt="Original notebook page showing two rows of hand-drawn phone screens"><figcaption>01a · Mapping the screen sequence</figcaption></figure>
+            <figure><img src="img/notebook-camera.webp" loading="lazy" alt="Two hand-drawn camera-view layouts with handwritten design notes between them"><figcaption>01b · Exploring the camera view</figcaption></figure>
           </div>
         </section>
         <section class="content-section">
-          <div class="section-label">03 / Screen studies</div>
-          <div class="section-body"><h2>Keep the shelf name in sight</h2>
-            <p>The destination uses the Swedish name a visitor would look for on the shelf. It stays visible through the turn and appears again at arrival. A dark outline separates the pale arrow from the floor; “Sväng höger” gives the same instruction in words.</p>
-          </div>
-          <div class="boards screens">
-            <figure><img src="img/screen-1.svg" loading="lazy" lang="en" alt="Swedish start screen: Music books and films is the destination; scanning a QR code is the alternate action"><figcaption>Choose · Destination or QR</figcaption></figure>
-            <figure><img src="img/screen-2.svg" loading="lazy" alt="Illustrated camera view: turn right toward Music books and films, with an option to end guidance"><figcaption>Follow · One turn in context</figcaption></figure>
-            <figure><img src="img/screen-3.svg" loading="lazy" alt="Arrival screen confirms Music books and films with a check mark, text and a Done button"><figcaption>Arrive · A named stopping point</figcaption></figure>
+          <div class="section-label">02 / Choose</div>
+          <div class="section-body"><h2>Choose a shelf by name</h2><p>The wireframe gives most of the screen to a list. In the prototype, those placeholder lines become the names a visitor will see in the library, including Musikböcker och filmer. Search sits above the list; the camera shortcut stays below it.</p></div>
+          <div class="plates comparison">
+            <figure><figcaption>Wireframe</figcaption><img src="img/wire-choose.webp" alt="Wireframe of a destination list with a search field and a circular action below" loading="lazy" width="402" height="874"></figure>
+            <figure><figcaption>Original prototype</figcaption><img src="img/prototype-choose.webp" alt="Prototype list of Swedish library sections with search and camera controls" loading="lazy" width="402" height="874"></figure>
           </div>
         </section>
         <section class="content-section">
-          <div class="section-label">Next test</div>
-          <div class="section-body"><h2>Does the turn read before the visitor stops?</h2>
-            <p>These are static mockups with an illustrated camera view. A useful next test would be to return to the same aisle, watch where visitors slow down, and ask them to point to the shelf when the arrival screen appears. That would distinguish reaching the section from knowing you have reached it.</p>
-            <p><a href="../ar-navigation/index.html">View the original research, prototype and library demo →</a></p>
+          <div class="section-label">03 / Follow</div>
+          <div class="section-body"><h2>Put the direction on the floor</h2><p>The wireframe sets aside the centre of the view for a directional cue. In the actual library scene, the turquoise arrow sits over the floor markings. “Följ pilarnas riktning” and the remaining distance stay near the top, clear of the route.</p></div>
+          <div class="plates comparison">
+            <figure><figcaption>Wireframe</figcaption><img src="img/wire-follow.webp" alt="Black directional arrow beneath the instruction and remaining distance in the wireframe" loading="lazy" width="402" height="874"></figure>
+            <figure><figcaption>Original prototype</figcaption><img src="img/prototype-follow.webp" alt="Turquoise AR arrow over the real library floor, with 40 meters remaining" loading="lazy" width="402" height="874"></figure>
+          </div>
+        </section>
+        <section class="content-section">
+          <div class="section-label">04 / Arrive</div>
+          <div class="section-body"><h2>Make the end unmistakable</h2><p>The last screen keeps the camera open. The arrow gives way to FRAMME on the floor, while “Du är framme!” and zero meters confirm the same thing above it. The visitor can still see the shelves they have reached.</p></div>
+          <div class="plates comparison">
+            <figure><figcaption>Wireframe</figcaption><img src="img/wire-arrive.webp" alt="Arrival wireframe with FRAMME in perspective on the floor" loading="lazy" width="402" height="874"></figure>
+            <figure><figcaption>Original prototype</figcaption><img src="img/prototype-arrive.webp" alt="Original camera view beside the library shelves, with the turquoise FRAMME arrival marker" loading="lazy" width="402" height="874"></figure>
+          </div>
+        </section>
+        <section class="content-section">
+          <div class="section-label">05 / In the library</div>
+          <div class="section-body"><h2>Watch the original route</h2>
+            <p>The prototype paired a Figma interface with a Bezi AR scene. In the original test, one participant followed the guidance to Musikböcker och filmer without assistance. The recording shows how the cue sits in the physical space.</p>
+            <div class="video-block" style="margin-top: 24px;">
+              <iframe title="Original AR navigation prototype at Gothenburg City Library" src="https://player.vimeo.com/video/1067061936?h=2b486daf3b" width="640"
+                height="360" frameborder="0" referrerpolicy="strict-origin-when-cross-origin"
+                allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share"
+                allowfullscreen></iframe>
+            </div>
+            <p><a href="../ar-navigation/index.html">Read the original research and test notes →</a></p>
           </div>
         </section>
         <a href="../../index.html" class="next-project">
